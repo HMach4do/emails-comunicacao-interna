@@ -25,7 +25,7 @@ Coleção de comunicados internos de RH em HTML: datas comemorativas, mudanças 
 - [Natal](natal.html): mensagem e expediente especial
 - [Ano Novo](ano-novo.html): mensagem, história da empresa e expediente
 - [Useflow](useflow.html): primeiro acesso ao app de comunicação interna
-- [Alelo](alelo.html): guia do benefício VA/VR
+- [Alelo](alelo.html): vantagens do app Meu Alelo
 
 ## Tecnologias
 

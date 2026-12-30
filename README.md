@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/ano-novo.png" alt="E-mail de Ano Novo" width="360" />
+<img src="docs/alelo.png" alt="E-mail do Alelo" width="360" />
 
 # E-mails de Comunicação Interna
 

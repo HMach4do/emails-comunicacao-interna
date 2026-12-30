@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="docs/alelo.png" alt="E-mail do Alelo" width="360" />
 
@@ -12,7 +12,7 @@ Modelos de e-mail em HTML para comunicados de RH, feitos para colar direto no we
 
 </div>
 
-> Versão de demonstração: a empresa "Horizonte Móveis e Eletro", os contatos e os logos são fictícios.
+> Versão de demonstração: os contatos da assinatura são fictícios.
 
 ## Sobre
 
